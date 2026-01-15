@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neadora. | Premium Deodorant Packages</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <p>Free shipping on orders over $50 | Sustainable packaging for a better tomorrow</p>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <a href="#" class="logo" data-page="home">neadora.</a>
+
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="#" class="nav-link" data-page="packages">Deodorant Packages</a></li>
+                    <li><a href="#" class="nav-link" data-page="refills">Refills</a></li>
+                    <li class="has-dropdown">
+                        <a href="#" class="nav-link" data-page="collections">Special Collections</a>
+                        <div class="dropdown">
+                            <a href="#" data-collection="fresh-paws">Fresh Paws Project</a>
+                            <a href="#" data-collection="christmas">Christmas Collection</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="search-toggle" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="11" cy="11" r="8"/>
+                        <path d="m21 21-4.35-4.35"/>
+                    </svg>
+                </button>
+                <button class="cart-toggle" aria-label="Cart">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <path d="M16 10a4 4 0 0 1-8 0"/>
+                    </svg>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav">
+        <nav>
+            <ul>
+                <li><a href="#" data-page="home">Home</a></li>
+                <li><a href="#" data-page="packages">Deodorant Packages</a></li>
+                <li><a href="#" data-page="refills">Refills</a></li>
+                <li><a href="#" data-page="collections">Special Collections</a></li>
+                <li class="mobile-sub"><a href="#" data-collection="fresh-paws">— Fresh Paws Project</a></li>
+                <li class="mobile-sub"><a href="#" data-collection="christmas">— Christmas Collection</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Page -->
+        <section id="page-home" class="page active">
+            <!-- Hero Section -->
+            <div class="hero">
+                <div class="hero-content">
+                    <h1 class="hero-title">Thoughtfully designed.<br>Naturally beautiful.</h1>
+                    <p class="hero-subtitle">Premium deodorant packages that care for you and the planet.</p>
+                    <a href="#" class="btn btn-primary" data-page="packages">Explore Collection</a>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-product" id="hero-random-product">
+                        <!-- Random product image will be inserted by JS -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured Section -->
+            <section class="featured-section">
+                <div class="section-header">
+                    <h2>Featured Products</h2>
+                    <p>Discover our most loved designs</p>
+                </div>
+                <div class="featured-grid" id="featured-products">
+                    <!-- Populated by JS -->
+                </div>
+            </section>
+
+            <!-- Story Section -->
+            <section class="story-section">
+                <div class="story-content">
+                    <span class="story-label">Our Story</span>
+                    <h2>Made with intention</h2>
+                    <p>At Neadora, we believe personal care should be beautiful, sustainable, and effective. Each package is designed with purpose — to bring a moment of joy to your daily routine while minimizing our footprint on the planet.</p>
+                    <a href="#" class="btn btn-secondary">Learn More</a>
+                </div>
+                <div class="story-image">
+                    <img src="images/about-us.jpeg" alt="About Neadora" class="story-img">
+                </div>
+            </section>
+
+            <!-- Collections Preview -->
+            <section class="collections-preview">
+                <div class="section-header">
+                    <h2>Special Collections</h2>
+                    <p>Limited editions with purpose</p>
+                </div>
+                <div class="collections-grid">
+                    <a href="#" class="collection-card" data-collection="fresh-paws">
+                        <div class="collection-image">
+                            <img src="images/special-collections/fresh-paws/MainFreshPaws.jpeg" alt="Fresh Paws Project">
+                        </div>
+                        <div class="collection-info">
+                            <h3>Fresh Paws Project</h3>
+                            <p>Supporting animal shelters with every purchase</p>
+                        </div>
+                    </a>
+                    <a href="#" class="collection-card" data-collection="christmas">
+                        <div class="collection-image">
+                            <img src="images/special-collections/christmas/MainChristmas.jpeg" alt="Christmas Collection">
+                        </div>
+                        <div class="collection-info">
+                            <h3>Christmas Collection</h3>
+                            <p>Festive designs for the holiday season</p>
+                        </div>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Values Section -->
+            <section class="values-section">
+                <div class="values-grid">
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                <path d="M2 17l10 5 10-5"/>
+                                <path d="M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <h3>Sustainable Materials</h3>
+                        <p>All our packages are made from recycled and recyclable materials.</p>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                            </svg>
+                        </div>
+                        <h3>Cruelty Free</h3>
+                        <p>Never tested on animals. Always made with love.</p>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 6v6l4 2"/>
+                            </svg>
+                        </div>
+                        <h3>Long Lasting</h3>
+                        <p>48-hour protection that keeps you fresh all day.</p>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <h3>Made in Europe</h3>
+                        <p>Crafted with care in small batches.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Newsletter -->
+            <section class="newsletter-section">
+                <div class="newsletter-content">
+                    <h2>Join the Neadora Community</h2>
+                    <p>Subscribe for exclusive offers, new arrivals, and sustainable living tips.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </section>
+        </section>
+
+        <!-- Products Page (Packages) -->
+        <section id="page-packages" class="page">
+            <div class="page-header">
+                <h1>Deodorant Packages</h1>
+                <p>Discover our full range of beautifully designed deodorant packages</p>
+            </div>
+
+            <!-- Filters -->
+            <div class="filters-bar">
+                <div class="filters-left">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="pattern">Pattern</button>
+                    <button class="filter-btn" data-filter="plain">Plain</button>
+                </div>
+                <div class="filters-right">
+                    <select class="sort-select">
+                        <option value="featured">Featured</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="newest">Newest</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="packages-grid">
+                <!-- Populated by JS -->
+            </div>
+        </section>
+
+        <!-- Refills Page -->
+        <section id="page-refills" class="page">
+            <div class="page-header">
+                <h1>Refills</h1>
+                <p>Keep your favorite package, refresh your protection</p>
+            </div>
+
+            <!-- Filters -->
+            <div class="filters-bar">
+                <div class="filters-left">
+                    <button class="filter-btn active" data-filter="all">All Scents</button>
+                    <button class="filter-btn" data-filter="men">Men</button>
+                    <button class="filter-btn" data-filter="women">Women</button>
+                </div>
+                <div class="filters-right">
+                    <select class="sort-select">
+                        <option value="featured">Featured</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="refills-grid">
+                <!-- Populated by JS -->
+            </div>
+        </section>
+
+        <!-- Special Collections Page -->
+        <section id="page-collections" class="page">
+            <div class="page-header">
+                <h1>Special Collections</h1>
+                <p>Limited editions designed with purpose</p>
+            </div>
+
+            <!-- Collection Selector -->
+            <div class="collection-tabs">
+                <button class="collection-tab active" data-collection="all">All Collections</button>
+                <button class="collection-tab" data-collection="fresh-paws">Fresh Paws Project</button>
+                <button class="collection-tab" data-collection="christmas">Christmas Collection</button>
+            </div>
+
+            <!-- Fresh Paws Section -->
+            <div class="collection-section" id="collection-fresh-paws">
+                <div class="collection-header">
+                    <div class="collection-header-content">
+                        <span class="collection-badge">Special Collection</span>
+                        <h2>Fresh Paws Project</h2>
+                        <p>10% of every purchase goes directly to animal shelters across Europe. Help us make a difference, one deodorant at a time.</p>
+                    </div>
+                    <div class="collection-header-image">
+                        <img src="images/special-collections/fresh-paws/MainFreshPaws.jpeg" alt="Fresh Paws Collection" class="hero-img">
+                    </div>
+                </div>
+                <div class="products-grid" id="fresh-paws-grid">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+
+            <!-- Christmas Section -->
+            <div class="collection-section" id="collection-christmas">
+                <div class="collection-header">
+                    <div class="collection-header-content">
+                        <span class="collection-badge">Limited Edition</span>
+                        <h2>Christmas Collection</h2>
+                        <p>Celebrate the season with our festive designs. Perfect as gifts or a special treat for yourself.</p>
+                    </div>
+                    <div class="collection-header-image">
+                        <img src="images/special-collections/christmas/MainChristmas.jpeg" alt="Christmas Collection" class="hero-img">
+                    </div>
+                </div>
+                <div class="products-grid" id="christmas-grid">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Detail Modal -->
+        <div class="product-modal" id="product-modal">
+            <div class="modal-overlay"></div>
+            <div class="modal-content">
+                <button class="modal-close" aria-label="Close">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <line x1="18" y1="6" x2="6" y2="18"/>
+                        <line x1="6" y1="6" x2="18" y2="18"/>
+                    </svg>
+                </button>
+                <div class="modal-grid">
+                    <div class="modal-images">
+                        <div class="modal-main-image">
+                            <div class="image-placeholder large" id="modal-image">
+                                <span>Product Image</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-details">
+                        <span class="modal-category" id="modal-category">Category</span>
+                        <h2 class="modal-title" id="modal-title">Product Name</h2>
+                        <p class="modal-price" id="modal-price">$0.00</p>
+                        <p class="modal-description" id="modal-description">Product description goes here.</p>
+
+                        <div class="modal-options">
+                            <div class="quantity-selector">
+                                <label>Quantity</label>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus">−</button>
+                                    <input type="number" value="1" min="1" max="10" id="modal-quantity">
+                                    <button class="qty-btn plus">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary btn-full" id="modal-add-to-cart">Add to Cart</button>
+
+                        <div class="modal-features">
+                            <div class="feature">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                                <span>Free shipping over $50</span>
+                            </div>
+                            <div class="feature">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                                <span>Sustainable packaging</span>
+                            </div>
+                            <div class="feature">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                                <span>48-hour protection</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-overlay"></div>
+        <div class="cart-panel">
+            <div class="cart-header">
+                <h2>Your Cart</h2>
+                <button class="cart-close" aria-label="Close cart">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <line x1="18" y1="6" x2="6" y2="18"/>
+                        <line x1="6" y1="6" x2="18" y2="18"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="cart-empty" id="cart-empty">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                    <line x1="3" y1="6" x2="21" y2="6"/>
+                    <path d="M16 10a4 4 0 0 1-8 0"/>
+                </svg>
+                <p>Your cart is empty</p>
+                <button class="btn btn-secondary" onclick="closeCart()">Continue Shopping</button>
+            </div>
+
+            <div class="cart-items" id="cart-items">
+                <!-- Populated by JS -->
+            </div>
+
+            <div class="cart-footer" id="cart-footer">
+                <div class="cart-subtotal">
+                    <span>Subtotal</span>
+                    <span id="cart-subtotal">$0.00</span>
+                </div>
+                <p class="cart-note">Shipping and taxes calculated at checkout</p>
+                <button class="btn btn-primary btn-full" id="checkout-btn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Page -->
+    <div class="checkout-page" id="checkout-page">
+        <div class="checkout-container">
+            <button class="checkout-back" id="checkout-back">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <line x1="19" y1="12" x2="5" y2="12"/>
+                    <polyline points="12 19 5 12 12 5"/>
+                </svg>
+                Back to Cart
+            </button>
+
+            <div class="checkout-grid">
+                <div class="checkout-form-section">
+                    <h1>Checkout</h1>
+
+                    <form class="checkout-form" id="checkout-form">
+                        <!-- Contact -->
+                        <div class="form-section">
+                            <h3>Contact Information</h3>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone (optional)</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                        </div>
+
+                        <!-- Shipping -->
+                        <div class="form-section">
+                            <h3>Shipping Address</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName">First Name</label>
+                                    <input type="text" id="firstName" name="firstName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName">Last Name</label>
+                                    <input type="text" id="lastName" name="lastName" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="address">Address</label>
+                                <input type="text" id="address" name="address" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="apartment">Apartment, suite, etc. (optional)</label>
+                                <input type="text" id="apartment" name="apartment">
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="city">City</label>
+                                    <input type="text" id="city" name="city" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="postalCode">Postal Code</label>
+                                    <input type="text" id="postalCode" name="postalCode" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="country">Country</label>
+                                <select id="country" name="country" required>
+                                    <option value="">Select country</option>
+                                    <option value="US">United States</option>
+                                    <option value="CA">Canada</option>
+                                    <option value="UK">United Kingdom</option>
+                                    <option value="DE">Germany</option>
+                                    <option value="FR">France</option>
+                                    <option value="NL">Netherlands</option>
+                                    <option value="BE">Belgium</option>
+                                    <option value="AT">Austria</option>
+                                    <option value="CH">Switzerland</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Shipping Method -->
+                        <div class="form-section">
+                            <h3>Shipping Method</h3>
+                            <div class="shipping-options">
+                                <label class="shipping-option">
+                                    <input type="radio" name="shipping" value="standard" checked>
+                                    <div class="option-content">
+                                        <div class="option-info">
+                                            <span class="option-name">Standard Shipping</span>
+                                            <span class="option-time">5-7 business days</span>
+                                        </div>
+                                        <span class="option-price">$4.99</span>
+                                    </div>
+                                </label>
+                                <label class="shipping-option">
+                                    <input type="radio" name="shipping" value="express">
+                                    <div class="option-content">
+                                        <div class="option-info">
+                                            <span class="option-name">Express Shipping</span>
+                                            <span class="option-time">2-3 business days</span>
+                                        </div>
+                                        <span class="option-price">$9.99</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Payment -->
+                        <div class="form-section">
+                            <h3>Payment</h3>
+                            <div class="form-group">
+                                <label for="cardNumber">Card Number</label>
+                                <input type="text" id="cardNumber" name="cardNumber" placeholder="1234 5678 9012 3456" required>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="expiry">Expiry Date</label>
+                                    <input type="text" id="expiry" name="expiry" placeholder="MM/YY" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="cvv">CVV</label>
+                                    <input type="text" id="cvv" name="cvv" placeholder="123" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="cardName">Name on Card</label>
+                                <input type="text" id="cardName" name="cardName" required>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full btn-large">Complete Order</button>
+                    </form>
+                </div>
+
+                <!-- Order Summary -->
+                <div class="order-summary">
+                    <h3>Order Summary</h3>
+                    <div class="summary-items" id="summary-items">
+                        <!-- Populated by JS -->
+                    </div>
+                    <div class="summary-totals">
+                        <div class="summary-row">
+                            <span>Subtotal</span>
+                            <span id="summary-subtotal">$0.00</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Shipping</span>
+                            <span id="summary-shipping">$4.99</span>
+                        </div>
+                        <div class="summary-row total">
+                            <span>Total</span>
+                            <span id="summary-total">$0.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Order Confirmation -->
+    <div class="order-confirmation" id="order-confirmation">
+        <div class="confirmation-content">
+            <div class="confirmation-icon">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <circle cx="12" cy="12" r="10"/>
+                    <polyline points="16 10 11 15 8 12"/>
+                </svg>
+            </div>
+            <h1>Thank You!</h1>
+            <p class="confirmation-message">Your order has been placed successfully.</p>
+            <p class="confirmation-email">A confirmation email will be sent to your inbox shortly.</p>
+            <div class="confirmation-order">
+                <span>Order Number</span>
+                <strong id="order-number">#NEA-000000</strong>
+            </div>
+            <button class="btn btn-primary" onclick="continueShopping()">Continue Shopping</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a href="#" class="footer-logo">neadora.</a>
+                <p>Premium deodorant packages designed with intention. Sustainable, beautiful, effective.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Pinterest">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M8 12c0-2.2 1.8-4 4-4s4 1.8 4 4-1.8 4-4 4"/>
+                            <path d="M9 18l2-6"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Facebook">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#" data-page="packages">Deodorant Packages</a></li>
+                        <li><a href="#" data-page="refills">Refills</a></li>
+                        <li><a href="#" data-collection="fresh-paws">Fresh Paws Project</a></li>
+                        <li><a href="#" data-collection="christmas">Christmas Collection</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>About</h4>
+                    <ul>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Ingredients</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Neadora. All rights reserved.</p>
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
